@@ -1,0 +1,38 @@
+export const mockNotifications = [
+    {
+        id: '1',
+        icon: 'calendar',
+        iconColor: '#D8A783',
+        title: 'Appointment Reminder',
+        body: 'You have an upcoming session with Dr. Evelyn Reed in 2 hours.',
+        time: '1m ago',
+        isRead: false,
+    },
+    {
+        id: '2',
+        icon: 'leaf',
+        iconColor: '#8A9E7F',
+        title: 'New Article Available',
+        body: 'Check out the new article: "5 Tips for Mindful Mornings".',
+        time: '3h ago',
+        isRead: false,
+    },
+    {
+        id: '3',
+        icon: 'chatbubble-ellipses',
+        iconColor: '#A8C77A',
+        title: 'New Message',
+        body: 'Dr. Samuel Jones has sent you a message.',
+        time: 'Yesterday',
+        isRead: true,
+    },
+    {
+        id: '4',
+        icon: 'star',
+        iconColor: '#F2DDA4',
+        title: 'Weekly Progress',
+        body: 'Your weekly wellness summary is ready to view. Keep up the great work!',
+        time: '3d ago',
+        isRead: true,
+    },
+];

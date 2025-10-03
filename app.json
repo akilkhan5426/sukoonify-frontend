@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Sukoonify",
+    "slug": "sukoonify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Icons/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F3F0"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/Icons/logo.png",
+        "backgroundColor": "#F5F3F0"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app needs access to your photos to let you upload them as resources."
+        }
+      ]
+    ]
+  }
+}
